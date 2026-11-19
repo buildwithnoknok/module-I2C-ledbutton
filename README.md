@@ -47,6 +47,7 @@ Typical use cases:
 | `0x11` | **RESET COUNT** | Reset cumulative press counter to 0 |
 | `0xB0` | **ENTER BOOTLOADER** | Reset into the I²C bootloader for an over‑the‑wire firmware update (see [Firmware](#firmware)) |
 | `0xB1` | **GET VERSION** | Standard noknok command — the next read returns 4 version bytes (see below) |
+| `0xB4` | **GET ID** | Standard noknok command (ADR-005) - the next read returns the 10-byte identity `[UID x8][TYPE 0x03][CRC8]`, identical to the reply at the staging address 0x7F; answered at any time in the assigned state |
 
 ### Version read (Pico ← Module)
 
