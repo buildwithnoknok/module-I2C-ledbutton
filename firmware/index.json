@@ -1,9 +1,9 @@
 {
   "module": "led_button",
-  "version": "2.4.1",
+  "version": "2.5.0",
   "url": "https://raw.githubusercontent.com/buildwithnoknok/module-I2C-ledbutton/main/firmware/bin/keyboard_firmware.bin",
   "layout": 2,
-  "size": 3144,
-  "crc32": "5adf10ae",
-  "released": "2026-09-11"
+  "size": 3200,
+  "crc32": "9f52fed7",
+  "released": "2026-11-20"
 }

@@ -6,13 +6,13 @@
   "file": "firmware/bin/led_button_full.bin",
   "flash_at": "0x08000000",
   "size": 16384,
-  "crc32": "fa59276c",
+  "crc32": "f13860d8",
   "app": {
     "source": "firmware/bin/keyboard_firmware.bin",
-    "version": "2.4.1",
+    "version": "2.5.0",
     "offset": "0x1400",
-    "size": 3144,
-    "crc32": "5adf10ae"
+    "size": 3200,
+    "crc32": "9f52fed7"
   },
   "bootloader": [
     {
