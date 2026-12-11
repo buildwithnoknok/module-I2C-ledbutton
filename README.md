@@ -129,6 +129,17 @@ kb.reset_count()
 | Flash header | J3 — 3-pad pogo (GND, SWIO, VCC), noknok M2.5-keyed footprint. SWIO/PD1 also carries the status LED (D4, active LOW). |
 | Hardware version | v2.0 |
 
+### Housing and keycap
+
+- Housing profile: [`mechanical/housing.json`](mechanical/housing.json), used by the
+  [Housing Configurator](https://buildwithnoknok.github.io/configurator/). The configurator can **sink** the LED Button
+  2 to 8 mm into the box, so the keycap grows out of a keycap well and hides the switch.
+- Keycaps: any keycap inside the open
+  [noknok keycap envelope](https://github.com/buildwithnoknok/Ecosystem/blob/main/mechanical/keycap-envelope.md)
+  (skirt max 18.8 x 18.8 mm, rest height, sink math, how to check your own). The default noknok keycaps (flat and
+  dome, print-ready STLs + JSCAD source) are in
+  [`Ecosystem/mechanical/keycaps/`](https://github.com/buildwithnoknok/Ecosystem/tree/main/mechanical/keycaps).
+
 ---
 
 ## Firmware
