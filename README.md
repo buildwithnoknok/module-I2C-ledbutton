@@ -48,6 +48,7 @@ Typical use cases:
 | `0xB0` | **ENTER BOOTLOADER** | Reset into the I²C bootloader for an over‑the‑wire firmware update (see [Firmware](#firmware)) |
 | `0xB1` | **GET VERSION** | Standard noknok command — the next read returns 4 version bytes (see below) |
 | `0xB4` | **GET ID** | Standard noknok command (ADR-005) - the next read returns the 10-byte identity `[UID x8][TYPE 0x03][CRC8]`, identical to the reply at the staging address 0x7F; answered at any time in the assigned state |
+| `0xB5` | **GET PROTECTION** | Standard noknok command (since 2.6.0) - the next read returns 3 bytes `[0xB5, state, state ^ 0xFF]`: state `0x01` = flash not read-protected, `0x02` = read-protected (now, or from the next reset on). The brain sends no bootloader update to a protected module |
 
 ### Version read (Pico ← Module)
 
